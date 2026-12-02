@@ -29,18 +29,21 @@ export default function Form() {
       <form onSubmit={handleSubmit}>
         <input
           type="text"
+          name="name"
           placeholder="Enter your name"
           value={form.name}
           onChange={handleChange}
         />
         <input
           type="password"
+          name="password"
           placeholder="Enter your password"
           value={form.password}
           onChange={handleChange}
         />
         <input
           type="email"
+          name="email"
           placeholder="Enter your email"
           value={form.email}
           onChange={handleChange}
